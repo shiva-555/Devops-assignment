@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.auto.tfvars
+
+# Never commit real secrets
+*.pem
+*secrets*
+
+# Local backup dumps
+backups/*.dump
+
+# OS
+.DS_Store
